@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal front-end developer portfolio of Eshmal Zahid — BS Computer Science student at UMT Lahore.">
+  <meta name="author" content="Eshmal Zahid">
+  <title>Eshmal Zahid | Aspiring Front-End Developer</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <!-- Module 12: Sticky Header & Navigation -->
+  <header id="top" class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Eshmal Zahid Home">
+        <span class="brand-badge">EZ</span>
+        <span class="brand-name">Eshmal<span>Zahid</span></span>
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Main navigation links -->
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#pathway" class="nav-link">Pathway</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#roadmap" class="nav-link">Roadmap</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#journal" class="nav-link">Journal</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Module 1: Home & Professional Identity -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">BS Computer Science Student &bull; UMT Lahore</p>
+          <h1>Eshmal <span class="accent-text">Zahid</span></h1>
+          <h2 class="hero-role">Aspiring Front-End Developer</h2>
+          <p class="hero-intro">
+            I design and build clean, responsive, and user-friendly websites using semantic HTML,
+            modern CSS, and vanilla JavaScript. Every project in this portfolio reflects hands-on
+            practice, thoughtful visual structure, and steady growth as a computer science student.
+          </p>
+
+          <div class="btn-group">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#resume" class="btn btn-secondary">View Resume</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Key highlights">
+            <li>
+              <strong>3</strong>
+              <span>GitHub Projects</span>
+            </li>
+            <li>
+              <strong>14</strong>
+              <span>Project Screenshots</span>
+            </li>
+            <li>
+              <strong>UMT</strong>
+              <span>BS CS (2024–Present)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Gentle 3D showcase card with banner poster and clickable project cards -->
+        <aside class="hero-showcase tilt-card" aria-label="My Projects showcase">
+          <div class="showcase-header">
+            <span class="pill-tag">My Projects</span>
+            <a href="https://github.com/CodeByEZ" target="_blank" rel="noopener noreferrer" class="showcase-repo">@CodeByEZ</a>
+          </div>
+
+          <div class="showcase-poster-frame">
+            <img src="./assests/my-projects-banner.png" alt="My Projects: Creative Web Portfolio poster featuring Glam Hub, UniPulse OS, and The Chronicles of Antigravity" class="showcase-poster-img">
+          </div>
+
+          <div class="showcase-mini-list">
+            <!-- Clickable Card 1: Glam Hub -->
+            <div class="mini-project-card" data-target="card-glamhub" data-project="glamhub" role="button" tabindex="0" aria-label="Scroll to and highlight Glam Hub">
+              <div class="mini-card-text">
+                <strong>Glam Hub</strong>
+                <span>UI Prototype &bull; HTML, CSS, Bootstrap</span>
+              </div>
+              <a href="https://github.com/CodeByEZ/beauty-web-structure" target="_blank" rel="noopener noreferrer" class="mini-repo-link" aria-label="Open Glam Hub GitHub repository">GitHub &rarr;</a>
+            </div>
+
+            <!-- Clickable Card 2: UniPulse OS -->
+            <div class="mini-project-card" data-target="card-unipulse" data-project="unipulse" role="button" tabindex="0" aria-label="Scroll to and highlight UniPulse OS">
+              <div class="mini-card-text">
+                <strong>UniPulse OS</strong>
+                <span>Academic Hub &bull; JS &amp; localStorage</span>
+              </div>
+              <a href="https://github.com/CodeByEZ/UNIPULSE-OS-PROJECT-REPO" target="_blank" rel="noopener noreferrer" class="mini-repo-link" aria-label="Open UniPulse OS GitHub repository">GitHub &rarr;</a>
+            </div>
+
+            <!-- Clickable Card 3: The Chronicles of Antigravity -->
+            <div class="mini-project-card" data-target="card-antigravity" data-project="antigravity" role="button" tabindex="0" aria-label="Scroll to and highlight The Chronicles of Antigravity">
+              <div class="mini-card-text">
+                <strong>The Chronicles of Antigravity</strong>
+                <span>3D Reader &bull; Tailwind, PDF.js, IndexedDB</span>
+              </div>
+              <a href="https://github.com/CodeByEZ/antigravity-3d-book-showcase" target="_blank" rel="noopener noreferrer" class="mini-repo-link" aria-label="Open The Chronicles of Antigravity GitHub repository">GitHub &rarr;</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Module 2: About Me -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 02 &bull; About Me</p>
+          <h2>Curious student, detail-focused builder.</h2>
+          <p>A grounded look at my academic background, strengths, and creative approach.</p>
+        </div>
+
+        <div class="grid-two">
+          <article class="glass-card">
+            <h3>My Story</h3>
+            <p>
+              I am <strong>Eshmal Zahid</strong>, a BS Computer Science student at the
+              <strong>University of Management and Technology, Lahore</strong>. Previously, I
+              completed my Intermediate in Computer Science (ICS) at <strong>Punjab College, Lahore</strong>,
+              where I discovered how rewarding it is to combine logical problem-solving with clean visual design.
+            </p>
+            <p>
+              My focus is building solid core fundamentals — structuring pages semantically with HTML5,
+              crafting responsive layouts with CSS3, and writing clear, understandable JavaScript
+              for interactive experiences that work smoothly on both mobile phones and desktops.
+            </p>
+          </article>
+
+          <aside class="glass-card lavender-tint">
+            <h3>Personal Strengths</h3>
+            <ul class="styled-list">
+              <li><strong>Visual Organization:</strong> Consistent spacing, balanced colors, and neat typography.</li>
+              <li><strong>Structured Code:</strong> Readable file organization with clear section comments.</li>
+              <li><strong>Growth Mindset:</strong> Open to feedback, debugging challenges, and continuous practice.</li>
+              <li><strong>Attention to Detail:</strong> Checking responsive alignment, links, and media on every screen.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 3: Career Pathway -->
+    <section id="pathway" class="section section-purple">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 03 &bull; Career Pathway</p>
+          <h2>Why Front-End Development</h2>
+          <p>Connecting design sensibility with practical engineering skills.</p>
+        </div>
+
+        <div class="grid-three">
+          <article class="glass-card hover-lift">
+            <span class="card-num">01</span>
+            <h3>Why This Path?</h3>
+            <p>
+              Front-end development lets me shape the part of software people directly see and
+              interact with. Turning ideas into welcoming, responsive web interfaces keeps me
+              motivated to learn every day.
+            </p>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <span class="card-num">02</span>
+            <h3>Core Responsibilities</h3>
+            <ul class="styled-list">
+              <li>Building accessible, semantic HTML5 layouts</li>
+              <li>Designing responsive, mobile-friendly CSS interfaces</li>
+              <li>Implementing smooth client-side JavaScript features</li>
+              <li>Testing usability, links, and visual consistency</li>
+            </ul>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <span class="card-num">03</span>
+            <h3>Career Goals</h3>
+            <ul class="styled-list">
+              <li>Master vanilla HTML, CSS, and JavaScript deeply</li>
+              <li>Build real-world projects with strong accessibility</li>
+              <li>Collaborate confidently using Git and GitHub</li>
+              <li>Step into a front-end internship or junior role</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 4: Skills & Competencies -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 04 &bull; Skills &amp; Competencies</p>
+          <h2>Descriptive skill levels grounded in real practice.</h2>
+          <p>Organized clearly across markup, programming, and academic tooling.</p>
+        </div>
+
+        <div class="grid-three">
+          <article class="glass-card hover-lift">
+            <h3>Markup &amp; Styling</h3>
+            <ul class="skill-rows">
+              <li><span>Semantic HTML5</span><span class="skill-level level-strong">Practiced in projects</span></li>
+              <li><span>CSS3 &amp; Custom Properties</span><span class="skill-level level-strong">Practiced in projects</span></li>
+              <li><span>Flexbox &amp; CSS Grid</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>Responsive Media Queries</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>Bootstrap 5</span><span class="skill-level level-exp">Used in Glam Hub</span></li>
+              <li><span>Tailwind CSS</span><span class="skill-level level-exp">Used in Antigravity</span></li>
+            </ul>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <h3>JavaScript &amp; Coursework</h3>
+            <ul class="skill-rows">
+              <li><span>Vanilla JavaScript</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>DOM &amp; Event Handling</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>Form Validation Logic</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>localStorage &amp; IndexedDB</span><span class="skill-level level-strong">Practiced in projects</span></li>
+              <li><span>PDF.js Integration</span><span class="skill-level level-exp">Explored in project</span></li>
+              <li><span>C++ &amp; SQL</span><span class="skill-level level-strong">Practiced in coursework</span></li>
+            </ul>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <h3>Tools &amp; Lab Workflow</h3>
+            <ul class="skill-rows">
+              <li><span>VS Code &amp; Live Server</span><span class="skill-level level-strong">Regular use</span></li>
+              <li><span>Git &amp; GitHub</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>Browser DevTools</span><span class="skill-level level-mid">Foundational</span></li>
+              <li><span>MS Word &amp; MS Excel</span><span class="skill-level level-strong">Practiced in coursework</span></li>
+              <li><span>Wireshark</span><span class="skill-level level-strong">Practiced in coursework</span></li>
+              <li><span>Cisco Packet Tracer</span><span class="skill-level level-strong">Practiced in coursework</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 5: Education & Learning Achievements -->
+    <section id="education" class="section section-purple">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 05 &bull; Education &amp; Achievements</p>
+          <h2>Academic foundation &amp; practical milestones.</h2>
+          <p>Formal computer science education paired with independent project building.</p>
+        </div>
+
+        <div class="grid-two">
+          <article class="glass-card hover-lift">
+            <span class="date-pill">2024 – Present</span>
+            <h3>BS Computer Science</h3>
+            <p class="institution">University of Management and Technology, Lahore</p>
+            <p class="card-subtitle">Relevant Coursework &amp; Practice</p>
+            <ul class="styled-list">
+              <li>Programming Fundamentals using C++</li>
+              <li>Relational Database Basics with SQL</li>
+              <li>Computer Networking Labs (Wireshark &amp; Packet Tracer)</li>
+              <li>Independent Front-End Web Design &amp; UI Projects</li>
+            </ul>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <span class="date-pill">2022 – 2024</span>
+            <h3>Intermediate in Computer Science (ICS)</h3>
+            <p class="institution">Punjab College, Lahore</p>
+            <p class="card-subtitle">Key Learning Outcomes &amp; Achievements</p>
+            <ul class="styled-list">
+              <li>Built strong analytical and structured problem-solving habits</li>
+              <li>Developed core foundations in computer science and mathematics</li>
+              <li>Completed Web Development practice builds published on GitHub</li>
+              <li>Web Development Course — currently in progress</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 6: Project Gallery -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 06 &bull; Project Gallery</p>
+          <h2>Selected Web Projects</h2>
+          <p>Explore my three GitHub repositories, filter by category, or open a full case study.</p>
+        </div>
+
+        <!-- Category filter bar -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All (3)</button>
+          <button type="button" class="filter-btn" data-filter="ui-prototype">UI Prototype</button>
+          <button type="button" class="filter-btn" data-filter="3d-reader">3D Reader</button>
+          <button type="button" class="filter-btn" data-filter="academic-hub">Academic Hub</button>
+          <button type="button" id="resetFilterBtn" class="reset-btn">Reset</button>
+        </div>
+
+        <p id="filterStatus" class="filter-status" aria-live="polite">Showing 3 of 3 projects</p>
+        <p id="emptyState" class="empty-state" style="display: none;">
+          No projects match the selected filter. Click Reset to view all projects.
+        </p>
+
+        <div class="grid-three projects-grid">
+          <!-- Project 1: Glam Hub -->
+          <article id="card-glamhub" class="project-card tilt-card" data-category="ui-prototype">
+            <div class="project-thumb-wrap">
+              <img src="./screenshots/project-1-home-top.jpg" alt="Glam Hub homepage top section" class="project-thumb">
+              <span class="project-tag">UI Prototype</span>
+              <span class="photo-count">4 views</span>
+            </div>
+            <div class="project-body">
+              <h3>Glam Hub</h3>
+              <p>
+                A cohesive multi-page beauty studio website (Home, About Us, Contact) styled in a
+                soft pink–purple palette using HTML5, CSS3, and Bootstrap 5.
+              </p>
+              <div class="tech-chips">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Bootstrap 5</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="glamhub">
+                  Case Study
+                </button>
+                <a href="https://github.com/CodeByEZ/beauty-web-structure" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: The Chronicles of Antigravity -->
+          <article id="card-antigravity" class="project-card tilt-card" data-category="3d-reader">
+            <div class="project-thumb-wrap">
+              <img src="./screenshots/project-2-antigravity-hero.jpg" alt="The Chronicles of Antigravity hero section" class="project-thumb">
+              <span class="project-tag tag-purple">3D Reader</span>
+              <span class="photo-count">5 views</span>
+            </div>
+            <div class="project-body">
+              <h3>The Chronicles of Antigravity</h3>
+              <p>
+                An editorial 3D book showcase featuring an angled hardcover stage, reviews,
+                contact layout, PDF.js viewing, IndexedDB storage, and a demo admin login modal.
+              </p>
+              <div class="tech-chips">
+                <span>Tailwind CSS</span>
+                <span>PDF.js</span>
+                <span>IndexedDB</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="antigravity">
+                  Case Study
+                </button>
+                <a href="https://github.com/CodeByEZ/antigravity-3d-book-showcase" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: UniPulse OS -->
+          <article id="card-unipulse" class="project-card tilt-card" data-category="academic-hub">
+            <div class="project-thumb-wrap">
+              <img src="./screenshots/project-3-unipulse-hero.jpg" alt="UniPulse OS academic hub command center" class="project-thumb">
+              <span class="project-tag tag-gradient">Academic Hub</span>
+              <span class="photo-count">5 views</span>
+            </div>
+            <div class="project-body">
+              <h3>UniPulse OS</h3>
+              <p>
+                A CS academic hub with assignment countdowns, weekly planning, light/dark toggle,
+                exam readiness checklists (Quizzes, Mids, Finals), and localStorage persistence.
+              </p>
+              <div class="tech-chips">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>localStorage</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="unipulse">
+                  Case Study
+                </button>
+                <a href="https://github.com/CodeByEZ/UNIPULSE-OS-PROJECT-REPO" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 8: Career Roadmap -->
+    <section id="roadmap" class="section section-purple">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 08 &bull; Career Roadmap</p>
+          <h2>My 6–12 Month Growth Plan</h2>
+          <p>Step-by-step milestones turning fundamentals into production readiness.</p>
+        </div>
+
+        <div class="grid-four">
+          <article class="glass-card hover-lift roadmap-card">
+            <span class="status-pill status-completed">Completed</span>
+            <h3>Months 1–2</h3>
+            <p>Built foundational multi-page layouts, cards, forms, and published 3 public GitHub repositories.</p>
+          </article>
+
+          <article class="glass-card hover-lift roadmap-card">
+            <span class="status-pill status-progress">In Progress</span>
+            <h3>Months 3–5</h3>
+            <p>Deepening vanilla JavaScript DOM control, form validation, accessibility, and mobile responsiveness.</p>
+          </article>
+
+          <article class="glass-card hover-lift roadmap-card">
+            <span class="status-pill status-planned">Planned</span>
+            <h3>Months 6–9</h3>
+            <p>Practice clean Git branching, consume public JSON APIs, and refine UI testing habits.</p>
+          </article>
+
+          <article class="glass-card hover-lift roadmap-card">
+            <span class="status-pill status-planned">Planned</span>
+            <h3>Months 10–12</h3>
+            <p>Learn one modern front-end framework on top of solid basics and apply for front-end internships.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 9: Resume & Professional Profiles -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 09 &bull; Resume &amp; Profiles</p>
+          <h2>Curriculum Vitae &amp; GitHub</h2>
+          <p>Preview my CV directly in your browser, zoom in for details, or download the PDF copy.</p>
+        </div>
+
+        <div class="resume-grid">
+          <article class="glass-card resume-summary">
+            <h3>Career Summary</h3>
+            <p>
+              Motivated BS Computer Science undergraduate at UMT Lahore passionate about crafting
+              responsive, clean, and user-friendly websites. Experienced with HTML5, CSS3, basic
+              JavaScript, coursework in C++ and SQL, and personal web projects published on GitHub.
+            </p>
+            <p>
+              Eager to keep learning from experienced developers, strengthen core engineering habits,
+              and contribute thoughtfully to real front-end interfaces.
+            </p>
+
+            <div class="btn-group">
+              <a href="./assests/cv/Eshmal_Zahid_CV.pdf" class="btn btn-primary" download>
+                Download CV (PDF)
+              </a>
+              <button type="button" id="openCvBtn" class="btn btn-secondary">
+                Zoom CV
+              </button>
+              <a href="https://github.com/CodeByEZ" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                GitHub Profile
+              </a>
+            </div>
+          </article>
+
+          <!-- Framed 3D-tilt CV Preview Image -->
+          <aside class="cv-frame tilt-card" id="cvPreviewCard" role="button" tabindex="0" aria-label="Click to zoom CV preview image">
+            <div class="cv-inner">
+              <img src="./assests/cv/cv-preview.jpg" alt="Eshmal Zahid Curriculum Vitae preview" class="cv-preview-img">
+            </div>
+            <span class="cv-caption">Click image to zoom</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 10: Learning Journal -->
+    <section id="journal" class="section section-purple">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 10 &bull; Learning Journal</p>
+          <h2>Reflections From Real Builds</h2>
+          <p>Three practical lessons captured while designing and coding my projects.</p>
+        </div>
+
+        <div class="grid-three">
+          <article class="glass-card hover-lift">
+            <span class="journal-tag">Entry 01 &bull; Glam Hub</span>
+            <h3>Consistency Builds Trust</h3>
+            <p>
+              Linking Home, About Us, and Contact taught me how matching navigation bars, button
+              shapes, and balanced card heights instantly make a multi-page site feel cohesive.
+            </p>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <span class="journal-tag">Entry 02 &bull; Antigravity</span>
+            <h3>Visual Hierarchy &amp; Depth</h3>
+            <p>
+              Working on a 3D book showcase showed me how subtle perspective transforms, generous
+              whitespace, and clean typography guide a visitor’s eye without visual clutter.
+            </p>
+          </article>
+
+          <article class="glass-card hover-lift">
+            <span class="journal-tag">Entry 03 &bull; UniPulse OS</span>
+            <h3>Interactive State with Simple JS</h3>
+            <p>
+              Combining basic loops, event listeners, and browser localStorage turned static
+              course lists into a practical exam-readiness tracker for Quizzes, Mids, and Finals.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 11: Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Module 11 &bull; Contact</p>
+          <h2>Let’s Connect</h2>
+          <p>Reach out for internships, collaboration, or feedback on any of my projects.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="glass-card lavender-tint contact-info">
+            <h3>Direct Channels</h3>
+            <p>Feel free to message me using the form or reach out directly via email or GitHub.</p>
+
+            <a href="mailto:eshmalz29@gmail.com" class="contact-link-box">
+              <span class="contact-badge">@</span>
+              <span>
+                <strong>Email</strong>
+                <small>eshmalz29@gmail.com</small>
+              </span>
+            </a>
+
+            <a href="https://github.com/CodeByEZ" target="_blank" rel="noopener noreferrer" class="contact-link-box">
+              <span class="contact-badge badge-dark">GH</span>
+              <span>
+                <strong>GitHub Profile</strong>
+                <small>github.com/CodeByEZ</small>
+              </span>
+            </a>
+          </aside>
+
+          <!-- Contact form with FormSubmit + client-side JS validation -->
+          <div class="glass-card">
+            <form id="contactForm" action="https://formsubmit.co/eshmalz29@gmail.com" method="POST" novalidate>
+              <!-- Optional FormSubmit configuration -->
+              <input type="hidden" name="_subject" value="New message from Eshmal Zahid Portfolio">
+              <input type="hidden" name="_template" value="table">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="userName">Full Name</label>
+                  <input type="text" id="userName" name="name" placeholder="Your name" required>
+                  <p id="nameError" class="error-msg"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="userEmail">Email Address</label>
+                  <input type="email" id="userEmail" name="email" placeholder="you@example.com" required>
+                  <p id="emailError" class="error-msg"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="userSubject">Subject</label>
+                <input type="text" id="userSubject" name="subject" placeholder="Internship, feedback, or question" required>
+                <p id="subjectError" class="error-msg"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="userMessage">Message</label>
+                <textarea id="userMessage" name="message" rows="5" placeholder="Write your message here (at least 10 characters)..." required></textarea>
+                <p id="messageError" class="error-msg"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary full-width">Send Message</button>
+              <p id="formNotice" class="form-notice" style="display: none;"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Module 12: Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <span class="brand-badge">EZ</span>
+          <span class="brand-name">Eshmal<span>Zahid</span></span>
+        </a>
+        <p>Aspiring Front-End Developer &bull; BS Computer Science Student at UMT Lahore.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Profiles</h3>
+        <ul>
+          <li><a href="https://github.com/CodeByEZ" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li>
+          <li><a href="mailto:eshmalz29@gmail.com">eshmalz29@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Projects</h3>
+        <ul>
+          <li><a href="https://github.com/CodeByEZ/beauty-web-structure" target="_blank" rel="noopener noreferrer">Glam Hub</a></li>
+          <li><a href="https://github.com/CodeByEZ/antigravity-3d-book-showcase" target="_blank" rel="noopener noreferrer">The Chronicles of Antigravity</a></li>
+          <li><a href="https://github.com/CodeByEZ/UNIPULSE-OS-PROJECT-REPO" target="_blank" rel="noopener noreferrer">UniPulse OS</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-top-wrap">
+        <a href="#top" id="backToTop" class="btn btn-soft btn-sm">Back to Top &uarr;</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Eshmal Zahid. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Module 7: Project Case Study Modal -->
+  <div id="studyModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" style="display: none;">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modalCategory" class="project-tag">Category</span>
+          <h2 id="modalTitle">Project Title</h2>
+        </div>
+        <button type="button" id="closeStudyBtn" class="modal-close" aria-label="Close case study modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="gallery-stage">
+            <img id="modalImage" src="./screenshots/project-1-home-top.jpg" alt="Project screenshot">
+            <button type="button" id="prevImgBtn" class="gallery-arrow arrow-left" aria-label="Previous screenshot">&#10094;</button>
+            <button type="button" id="nextImgBtn" class="gallery-arrow arrow-right" aria-label="Next screenshot">&#10095;</button>
+            <span id="imgCounter" class="img-counter">1 / 4</span>
+          </div>
+          <p id="modalCaption" class="gallery-caption"></p>
+          <div id="modalThumbs" class="thumb-strip"></div>
+        </div>
+
+        <div class="modal-info-grid">
+          <div class="info-box">
+            <h3>Problem</h3>
+            <p id="modalProblem"></p>
+          </div>
+          <div class="info-box">
+            <h3>Tools Used</h3>
+            <p id="modalTools"></p>
+          </div>
+          <div class="info-box info-span">
+            <h3>Key Features</h3>
+            <ul id="modalFeatures" class="styled-list"></ul>
+          </div>
+          <div class="info-box">
+            <h3>Challenges</h3>
+            <p id="modalChallenges"></p>
+          </div>
+          <div class="info-box">
+            <h3>Limitations</h3>
+            <p id="modalLimitations"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modalRepoLink" href="https://github.com/CodeByEZ" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          View on GitHub
+        </a>
+        <button type="button" id="closeStudyFooterBtn" class="btn btn-outline btn-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Module 9 Modal: CV Zoom Lightbox -->
+  <div id="cvModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" style="display: none;">
+    <div class="modal-dialog cv-dialog">
+      <div class="modal-header">
+        <h2 id="cvModalTitle">Eshmal Zahid &mdash; CV Preview</h2>
+        <div class="zoom-controls">
+          <button type="button" id="zoomOutBtn" class="btn btn-outline btn-sm" aria-label="Zoom out">-</button>
+          <button type="button" id="zoomResetBtn" class="btn btn-soft btn-sm">100%</button>
+          <button type="button" id="zoomInBtn" class="btn btn-outline btn-sm" aria-label="Zoom in">+</button>
+          <a href="./assests/cv/Eshmal_Zahid_CV.pdf" class="btn btn-primary btn-sm" download>Download PDF</a>
+          <button type="button" id="closeCvBtn" class="modal-close" aria-label="Close CV zoom modal">&times;</button>
+        </div>
+      </div>
+
+      <div class="cv-zoom-viewport">
+        <img id="zoomCvImg" src="./assests/cv/cv-preview.jpg" alt="Zoomed preview of Eshmal Zahid CV">
+      </div>
+    </div>
+  </div>
+
+  <!-- Simple vanilla JavaScript -->
+  <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Eshmal Zahid — Personal Portfolio Website
 
-A clean, responsive personal portfolio website for **Eshmal Zahid (Aspiring Front-End Developer)** built strictly with semantic **HTML5**, plain **CSS3**, and beginner-friendly **vanilla JavaScript**.
+A clean, responsive personal portfolio website for **Eshmal Zahid (Front-End Developer)** built strictly with semantic **HTML5**, plain **CSS3**, and beginner-friendly **vanilla JavaScript**.
 
 ## Folder Structure
 
@@ -11,11 +11,11 @@ eshmal-portfolio/
 ├── css/
 │   └── styles.css      # Soft pink–purple theme, frosted glass cards, 3D tilt, responsive layout
 ├── js/
-│   └── main.js         # Simple vanilla JS (menu, active nav, filter, modals, CV zoom, form check)
+│   └── main.js         # Simple vanilla JS (menu, active nav, filter, case study modal, form check)
 ├── assests/
+│   ├── my-projects-banner.png
 │   └── cv/
-│       ├── Eshmal_Zahid_CV.pdf
-│       └── cv-preview.jpg
+│       └── Eshmal_Zahid_CV.pdf
 └── screenshots/
     ├── project-1-home-top.jpg
     ├── project-1-home-cards.jpg
@@ -40,17 +40,17 @@ eshmal-portfolio/
 
 ## Included Modules
 
-1. **Home & Professional Identity** — Name, role, intro, CTAs, and 3D featured-projects showcase card.
-2. **About Me** — BS CS / ICS background and personal strengths.
+1. **Home & Professional Identity** — Name, role, intro, CTAs, and 3D hero card with `./assests/my-projects-banner.png` and 3 clickable project cards.
+2. **About Me** — Background, strengths, and focus on front-end fundamentals.
 3. **Career Pathway** — Why Front-End Development, core responsibilities, and goals.
 4. **Skills & Competencies** — Grouped skill lists with descriptive text levels.
-5. **Education & Learning Achievements** — UMT Lahore (BS CS) and Punjab College (ICS).
-6. **Project Gallery** — Glam Hub, The Chronicles of Antigravity, and UniPulse OS with category filter + Reset + empty state.
+5. **Education & Learning Achievements** — B.S. in Computer Science (In Progress) at UMT Lahore and ICS at Punjab College.
+6. **Project Gallery** — Glam Hub, The Chronicles of Antigravity, and UniPulse OS with category filter, Reset, and empty state.
 7. **Project Case Studies** — Modal popup with screenshot slider, thumbnails, problem, tools, features, challenges, limitations, and GitHub link.
 8. **Career Roadmap** — 6–12 month growth plan (`Completed`, `In Progress`, `Planned`).
-9. **Resume & Professional Profiles** — Framed CV preview image (click to zoom), `Download CV (PDF)` button, and GitHub link.
+9. **Resume & Professional Profiles** — Balanced 2-card summary layout (`Core Strengths` & `Highlights`) with direct `Download CV (PDF)` button and GitHub link.
 10. **Learning Journal** — Three original reflections from building the projects.
-11. **Contact** — Client-side validation + FormSubmit (`https://formsubmit.co/eshmalz29@gmail.com`) + direct `mailto:` link.
+11. **Contact** — Client-side validation + Web3Forms API (`https://api.web3forms.com/submit`) + direct `mailto:eshmalz29@gmail.com` link.
 12. **Navigation & Footer** — Sticky header, mobile menu toggle, active section highlight, smooth back-to-top, image error handling, and clean copyright footer.
 
 ## Tech Stack

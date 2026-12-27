@@ -257,7 +257,7 @@ var projectData = {
     title: "UniPulse OS",
     category: "Academic Hub",
     repo: "https://github.com/CodeByEZ/UNIPULSE-OS-PROJECT-REPO",
-    problem: "Organize Computer Science assignments, weekly plans, and exam readiness across Quizzes, Midterms, and Finals in one focused interface.",
+    problem: "Organize computer science assignments, weekly plans, and exam readiness across Quizzes, Midterms, and Finals in one focused interface.",
     tools: "HTML5, CSS3, Vanilla JavaScript, localStorage",
     features: [
       "Command Center header showing urgent deadlines, open tasks, and exam readiness.",
@@ -265,7 +265,7 @@ var projectData = {
       "Dedicated filter tabs for All Exams, Quizzes, Mids, and Finals.",
       "Interactive syllabus checkpoint pills that update progress percentages and persist in localStorage."
     ],
-    challenges: "Updating readiness progress bars accurately each time a student toggles a syllabus topic pill.",
+    challenges: "Updating readiness progress bars accurately each time a user toggles a syllabus topic pill.",
     limitations: "All task data is stored locally inside browser localStorage on the current device with seeded starter courses and no cloud sync.",
     images: [
       "./screenshots/project-3-unipulse-hero.jpg",
@@ -414,83 +414,12 @@ studyModal.addEventListener("click", function (event) {
   }
 });
 
-/* ---------------------------------------------------------
-   8. CV ZOOM LIGHTBOX MODAL
-   Allows zooming in, zooming out, and resetting the CV image
-   --------------------------------------------------------- */
-var cvModal = document.getElementById("cvModal");
-var cvPreviewCard = document.getElementById("cvPreviewCard");
-var openCvBtn = document.getElementById("openCvBtn");
-var closeCvBtn = document.getElementById("closeCvBtn");
-var zoomCvImg = document.getElementById("zoomCvImg");
-var zoomInBtn = document.getElementById("zoomInBtn");
-var zoomOutBtn = document.getElementById("zoomOutBtn");
-var zoomResetBtn = document.getElementById("zoomResetBtn");
-
-var zoomPercent = 100;
-
-function applyCvZoom() {
-  zoomCvImg.style.width = zoomPercent + "%";
-  zoomResetBtn.textContent = zoomPercent + "%";
-}
-
-function openCvModal() {
-  zoomPercent = 100;
-  applyCvZoom();
-  cvModal.style.display = "block";
-  document.body.classList.add("modal-open");
-}
-
-function closeCvModal() {
-  cvModal.style.display = "none";
-  document.body.classList.remove("modal-open");
-}
-
-cvPreviewCard.addEventListener("click", openCvModal);
-cvPreviewCard.addEventListener("keydown", function (event) {
-  if (event.key === "Enter" || event.key === " ") {
-    event.preventDefault();
-    openCvModal();
-  }
-});
-openCvBtn.addEventListener("click", openCvModal);
-closeCvBtn.addEventListener("click", closeCvModal);
-
-zoomInBtn.addEventListener("click", function () {
-  if (zoomPercent < 225) {
-    zoomPercent = zoomPercent + 25;
-    applyCvZoom();
-  }
-});
-
-zoomOutBtn.addEventListener("click", function () {
-  if (zoomPercent > 75) {
-    zoomPercent = zoomPercent - 25;
-    applyCvZoom();
-  }
-});
-
-zoomResetBtn.addEventListener("click", function () {
-  zoomPercent = 100;
-  applyCvZoom();
-});
-
-cvModal.addEventListener("click", function (event) {
-  if (event.target === cvModal) {
-    closeCvModal();
-  }
-});
-
-// Close open modals with Escape key and switch slides with arrow keys
+// Close the case study modal with Escape key and switch slides with arrow keys
 document.addEventListener("keydown", function (event) {
-  if (event.key === "Escape") {
-    if (studyModal.style.display === "block") {
+  if (studyModal.style.display === "block") {
+    if (event.key === "Escape") {
       closeCaseStudy();
-    } else if (cvModal.style.display === "block") {
-      closeCvModal();
-    }
-  } else if (studyModal.style.display === "block") {
-    if (event.key === "ArrowLeft") {
+    } else if (event.key === "ArrowLeft") {
       renderSlide(slideIndex - 1);
     } else if (event.key === "ArrowRight") {
       renderSlide(slideIndex + 1);
@@ -499,14 +428,16 @@ document.addEventListener("keydown", function (event) {
 });
 
 /* ---------------------------------------------------------
-   9. CONTACT FORM VALIDATION (WITH FORMSUBMIT)
-   Checks fields with basic if/else before submitting
+   8. CONTACT FORM VALIDATION & WEB3FORMS SUBMISSION
+   Validates fields with basic if/else, then sends via fetch()
    --------------------------------------------------------- */
 var contactForm = document.getElementById("contactForm");
+var web3formsKey = document.getElementById("web3formsKey");
 var userName = document.getElementById("userName");
 var userEmail = document.getElementById("userEmail");
 var userSubject = document.getElementById("userSubject");
 var userMessage = document.getElementById("userMessage");
+var submitBtn = document.getElementById("submitBtn");
 
 var nameError = document.getElementById("nameError");
 var emailError = document.getElementById("emailError");
@@ -514,7 +445,16 @@ var subjectError = document.getElementById("subjectError");
 var messageError = document.getElementById("messageError");
 var formNotice = document.getElementById("formNotice");
 
+function showFallbackNotice() {
+  formNotice.style.display = "block";
+  formNotice.innerHTML =
+    'Could not send message right now. Please email directly at ' +
+    '<a href="mailto:eshmalz29@gmail.com" style="color: #DB2777; text-decoration: underline;">eshmalz29@gmail.com</a>.';
+}
+
 contactForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
   nameError.textContent = "";
   emailError.textContent = "";
   subjectError.textContent = "";
@@ -548,11 +488,50 @@ contactForm.addEventListener("submit", function (event) {
   }
 
   if (!isValid) {
-    event.preventDefault();
     formNotice.style.display = "block";
     formNotice.textContent = "Please fix the highlighted fields before sending your message.";
-  } else {
-    formNotice.style.display = "block";
-    formNotice.textContent = "Sending your message via FormSubmit...";
+    return;
   }
+
+  // Helpful reminder if the placeholder access key has not been replaced yet
+  var accessKeyVal = web3formsKey.value.trim();
+  if (accessKeyVal === "" || accessKeyVal === "YOUR_WEB3FORMS_ACCESS_KEY") {
+    formNotice.style.display = "block";
+    formNotice.innerHTML =
+      'Please add your Web3Forms access key in index.html, or email directly at ' +
+      '<a href="mailto:eshmalz29@gmail.com" style="color: #DB2777; text-decoration: underline;">eshmalz29@gmail.com</a>.';
+    return;
+  }
+
+  // Disable button while sending
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Sending...";
+  formNotice.style.display = "block";
+  formNotice.textContent = "Sending your message...";
+
+  var formData = new FormData(contactForm);
+
+  fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    body: formData
+  })
+    .then(function (response) {
+      return response.json();
+    })
+    .then(function (data) {
+      if (data.success) {
+        formNotice.style.display = "block";
+        formNotice.textContent = "Message sent! Thank you.";
+        contactForm.reset();
+      } else {
+        showFallbackNotice();
+      }
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Send Message";
+    })
+    .catch(function () {
+      showFallbackNotice();
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Send Message";
+    });
 });
